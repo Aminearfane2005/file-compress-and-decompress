@@ -1,0 +1,6 @@
+
+=== COMPRESSION REPORT ===
+Original file: 114101 bytes
+Compressed file: 57727 bytes
+Saved: 49.41%
+Average code length: 4.04 bits/char
